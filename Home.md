@@ -14,6 +14,8 @@ Cliente Usuário da máquina de vender bilhetes.
 
 ### Diagrama dos Casos de Uso
 
+![](https://github.com/JoaoDias-223/ticket-machine/blob/antuniooh-doc_images/doc-images/usecasediagram.png)
+
 ### Especificação dos Casos de Uso
 
 ### Protótipos
