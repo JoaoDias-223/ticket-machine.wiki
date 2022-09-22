@@ -1,4 +1,4 @@
-# Ticket Machinef
+# Ticket Machine
 
 ## Engenharia de Requisitos
 
