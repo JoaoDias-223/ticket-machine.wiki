@@ -47,6 +47,12 @@ Cliente Usuário da máquina de vender bilhetes.
 | Pontos de Extensão | N/D                                                              |
 
 
+| Ações do Ator                                             | Ações do Sistema                                             |
+|-----------------------------------------------------------|--------------------------------------------------------------|
+| 1. O Cliente solicita impressão do bilhete de transporte. |                                                              |
+|                                                           | 2. O Sistema verifica o saldo e emite o bilhete              |
+|                                                           | 3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
+
 #### CSU03 – Solicitar troco
 
 | Identificador      | CSU03                                                                            |
