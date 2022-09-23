@@ -76,14 +76,20 @@ Cliente Usuário da máquina de vender bilhetes.
 # Projeto Orientado a Objetos
 
 ## Diagrama de Classes Principal
+![fei_tests_class drawio (1)](https://user-images.githubusercontent.com/63318342/192065768-76a2ff8a-a998-456d-86e0-da8eca05ce9d.png)
 
 ## Diagrama de Classes de interação
+<img width="578" alt="image" src="https://user-images.githubusercontent.com/63318342/192065832-d2c08c67-b832-4abe-b5d0-69e14e089ff0.png">
 
 ## Diagrama de Seqüência – Inserir dinheiro
+<img width="673" alt="image" src="https://user-images.githubusercontent.com/63318342/192065848-4ca715d7-d409-4d58-81df-b1656ea86bbf.png">
 
 ## Diagrama de Seqüência – Solicitar bilhete
+<img width="649" alt="image" src="https://user-images.githubusercontent.com/63318342/192065857-81243d30-0e9f-4d51-8add-904c4ce46d68.png">
 
 ## Diagrama de Seqüência – Solicitar troco
+<img width="1107" alt="image" src="https://user-images.githubusercontent.com/63318342/192065870-b5d2acb4-37ff-4903-ad8d-31633e224762.png">
+
 
 
 
